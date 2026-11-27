@@ -1,0 +1,6 @@
+{
+  "name": "AcuHear",
+  "description": "Smart hearing aid with real-time audio amplification, noise cancellation, audiogram equalizer, and 7-language live voice-to-screen subtitles & translation (English, Hindi, Malayalam, Tamil, Kannada, Telugu, Bangla).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
